@@ -1,8 +1,8 @@
 <div align="center">
 
-# Hi, I'm Rao2424 🐕🐱
+# Hi, I'm Rao2424 🐕
 
-*Java Backend Developer · AI Agent Explorer · ShangHai , China*  
+*Java Backend Developer , China*  
 
 </div>
 
@@ -10,9 +10,9 @@
 
 ### 🧑‍💻 About
 
-- 🛡️ 关注后端、分布式系统与稳定性工程
-- 🔭 重视 Observability，通过 Logs、Metrics、Traces 理解系统真实运行行为
-- 🤖 探索 AI Agent、RAG、Tool Calling 与 AI-assisted Development
+- 🛡️ 关注后端、分布式系统 場景取捨的能力
+- 🔭 重视對工具、產品側的協調
+- 🤖 探索對業務帶來的價值
 - 🧠 努力 review AI coding
 - 🌱 持续探索 AI Agent 时代的软件工程与开发范式
 
@@ -21,7 +21,7 @@
 ### 🎯 Interests
 
 - ☁️ blockchain
-- 🤖 quantitative finance
+- 😄 Game Strategy Design
 
 ---
 
@@ -31,7 +31,6 @@
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langgraph&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ---
